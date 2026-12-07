@@ -1,6 +1,7 @@
 # Note 
-This is older (9.26) than my <a href="https://github.com/fym35/IVLegacyBridge"> Immersive Vehicles Legacy Bridge </a> project
-I would recommend using that project, instead of this
+This is older (9.26) than my <a href="https://github.com/fym35/IVLegacyBridge"> Immersive Vehicles Legacy Bridge</a> project <br>
+A new repository for this was created on 7.12.2026, as i was cleaning up repos on my account <br>
+I would recommend using the Legacy Bridge instead of this
 
 # Golden Airport Pack - Ported Versions
 
